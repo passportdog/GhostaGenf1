@@ -1,0 +1,12 @@
+{
+  "version": "1.0.0",
+  "analyzedAt": "2026-07-22T00:00:00Z",
+  "gitCommitHash": "e6ee6d52f04c77216a9b5ae143971a0a325b16ce",
+  "analyzedFileCount": 113,
+  "nodeCount": 269,
+  "edgeCount": 574,
+  "layerCount": 9,
+  "tourStepCount": 8,
+  "generatedBy": "understand-anything (reproduced pipeline)",
+  "outputLanguage": "en"
+}

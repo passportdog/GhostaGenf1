@@ -47,3 +47,6 @@ next-env.d.ts
 /data/*.json
 /public/generated/**
 !/public/generated/.gitkeep
+
+# Understand-Anything intermediates (regenerated on each run)
+.ua/intermediate/

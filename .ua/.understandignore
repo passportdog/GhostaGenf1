@@ -1,0 +1,10 @@
+# Paths excluded from Understand-Anything analysis
+node_modules/
+.next/
+.git/
+public/generated/
+data/
+pnpm-lock.yaml
+*.log
+.env*
+.ua/intermediate/
